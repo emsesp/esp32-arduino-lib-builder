@@ -62,3 +62,5 @@ CONFIG_ESP_COREDUMP_DATA_FORMAT_ELF=y
 # New firmware stays pending verification until EMS-ESP confirms it after 2 minutes, a crash or restart before
 # then makes the bootloader roll back to the previous firmware. Only boards flashed over serial get the bootloader.
 CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y
+
+CONFIG_NVS_ALLOCATE_CACHE_IN_SPIRAM=y
